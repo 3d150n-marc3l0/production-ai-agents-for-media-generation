@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "mode": "endpoint",
+  "startup_s": null,
+  "ready_wait_s": null,
+  "load_s": null,
+  "latency_s": {
+    "k01": 1.3916,
+    "k02": 1.3063,
+    "k03": 1.2925,
+    "k04": 1.3065,
+    "k05": 1.3655,
+    "k06": 1.4281,
+    "k07": 1.2741,
+    "k08": 1.3201,
+    "k09": 1.3217,
+    "k10": 1.4195
+  },
+  "billable_s": null,
+  "billing_basis": "unavailable",
+  "config": {
+    "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+    "prompt": "a cute handmade crocheted amigurumi doll of a heavy metal frontman with long wild black yarn hair, knitted black and white corpse paint, wearing a tiny studded leather vest and spiky yarn wristbands; macro studio product photography, detailed wool fibers and stitches, shallow depth of field, cinematic lighting, no text. The doll is held aloft horizontally over a crowd of tiny blurred crocheted fans throwing metal horns in a dark club, energetic concert strobe and spotlight bokeh.",
+    "seed": 7,
+    "params": {
+      "width": 512,
+      "height": 512,
+      "num_inference_steps": 20,
+      "guidance_scale": 4.5,
+      "negative_prompt": ""
+    }
+  },
+  "env": {
+    "driver": null,
+    "cuda": null,
+    "torch": null,
+    "diffusers": null,
+    "peak_vram_gb": null,
+    "gpu": "H100"
+  },
+  "assets": [
+    {
+      "file": "asset-k01.png",
+      "bytes": 411331,
+      "sha256": "00f4d58219ab44d72c149585052d095df908d1eadae60ec5220598314fff70c0"
+    },
+    {
+      "file": "asset-k02.png",
+      "bytes": 374291,
+      "sha256": "15dabf7647be193b9e4fec3fea1ef8e0cc5cfdb738697e8b1ffe2a45423e905b"
+    },
+    {
+      "file": "asset-k03.png",
+      "bytes": 357659,
+      "sha256": "35202efd92fa44e88a4344efa65a6c9d14f3192a085b8802c8a37ae4712ecb91"
+    },
+    {
+      "file": "asset-k04.png",
+      "bytes": 347420,
+      "sha256": "71d576658d7b68f19f0aeb3291bae8eefb647bcb2a0b3327cc712d8d6d6031cb"
+    },
+    {
+      "file": "asset-k05.png",
+      "bytes": 376442,
+      "sha256": "9b06f0cd9b6c97d67145afc0de8b96e8e0e7a01722ccde8990b64e4e24b211b2"
+    },
+    {
+      "file": "asset-k06.png",
+      "bytes": 391969,
+      "sha256": "05c2e5cd32222501be6028972e17b7d579c2d7f92f974a719aaa62904f889b90"
+    },
+    {
+      "file": "asset-k07.png",
+      "bytes": 384293,
+      "sha256": "9ffc71e23f3a1bc2f231856cd179b6f190a85aefb59b37fec09757ee0c64f6e4"
+    },
+    {
+      "file": "asset-k08.png",
+      "bytes": 348594,
+      "sha256": "31d167cfa159e200521d1b01d22054f302feb04510e28fe42043aeba3b45bd4b"
+    },
+    {
+      "file": "asset-k09.png",
+      "bytes": 313405,
+      "sha256": "c0aaf24465449418601c4753e93e2839651c32063065fd683ebf5b742850a77a"
+    },
+    {
+      "file": "asset-k10.png",
+      "bytes": 412916,
+      "sha256": "df7ccf9e602d08a1ff08b4b0f759e0466fe8fdd985a2c8c96d2b4b0bc70f6a3e"
+    }
+  ],
+  "status": "completed",
+  "started_at": [
+    "2026-12-07T19:53:37.907027+00:00"
+  ],
+  "finished_at": [
+    "2026-12-07T19:53:51.601244+00:00"
+  ]
+}

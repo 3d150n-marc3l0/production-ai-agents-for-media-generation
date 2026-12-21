@@ -68,14 +68,16 @@ All times are CET. Modules run Monday to Sunday. More on this cohort: [cohorts/2
 | Tue 3 Nov 2026 | Workshop: "Build a Media Agent: CPU Agent, GPU Models as Tools" | Live, 16:30-18:00 · [Register](https://luma.com/tj2nbrl2) · [Code](https://github.com/DataTalksClub/build-media-agent-workshop) |
 | Tue 10 Nov 2026 | Pre-Course Live Q&A | Live, 17:00-18:00 · [Register](https://luma.com/i4x6x2zy) |
 | Mon 16 Nov 2026 | Course launch | Live, 17:00-18:00 · [Register](https://luma.com/xey7h50c) |
-| Mon 16 Nov - Sun 6 Dec 2026 | [**Module 1: Consistent Media Generation on Serverless GPUs**](01-consistent-media-generation-on-serverless-gpus/README.md) (three weeks) | Homework 1, due Mon 7 Dec, and capstone proposal |
-| Mon 7 - Sun 13 Dec 2026 | [**Module 2: Multi-Agent Media Workflows**](02-multi-agent-media-workflows/README.md) | Homework 2, due Mon 14 Dec |
-| Mon 14 - Sun 20 Dec 2026 | [**Module 3: Batch Media Generation at Scale**](03-batch-media-generation-at-scale/README.md) | Homework 3 (leaderboard), due Mon 21 Dec |
-| Mon 21 - Sun 27 Dec 2026 | [**Module 4: Evaluation, Observability and Production**](04-evaluation-observability-production/README.md) | Capstone brief |
-| Fri 15 Jan 2027 | Capstone submission, Attempt 1 | Capstone |
-| Fri 22 Jan 2027 | Peer review, Attempt 1 | Capstone |
-| Fri 29 Jan 2027 | Capstone submission, Attempt 2 | Capstone |
-| Fri 5 Feb 2027 | Final peer review, Attempt 2 | Capstone |
+| Mon 16 Nov - Sun 6 Dec 2026 | [**Module 1: Consistent Media Generation on Serverless GPUs**](01-consistent-media-generation-on-serverless-gpus/README.md) (three weeks) | Homework 1, due Fri 11 Dec, and optional capstone planning |
+| Mon 7 - Sun 13 Dec 2026 | [**Module 2: Multi-Agent Media Workflows**](02-multi-agent-media-workflows/README.md) | Homework 2, due Mon 21 Dec |
+| Mon 14 - Sun 20 Dec 2026 | [**Module 3: Batch Media Generation at Scale**](03-batch-media-generation-at-scale/README.md) | Homework 3, due Mon 21 Dec |
+| Mon 21 - Sun 27 Dec 2026 | [**Module 4: Evaluation, Observability and Production**](04-evaluation-observability-production/README.md) | |
+| Thu 7 Jan 2027 | [Capstone Project (Attempt 0)](https://datatalks.club/courses/production-ai-agents-generative-media/2026/project/capstone0) and [Research Project (Attempt 0)](https://datatalks.club/courses/production-ai-agents-generative-media/2026/project/research-attempt-0) | Capstone |
+| Tue 12 Jan 2027 | Peer review (Attempt 0) | Capstone |
+| Fri 15 Jan 2027 | [Capstone Project (Attempt 1)](https://datatalks.club/courses/production-ai-agents-generative-media/2026/project/project-attempt-1) and [Research Project (Attempt 1)](https://datatalks.club/courses/production-ai-agents-generative-media/2026/project/research-attempt-1) | Capstone |
+| Fri 22 Jan 2027 | Peer review (Attempt 1) | Capstone |
+| Fri 29 Jan 2027 | [Capstone Project (Attempt 2)](https://datatalks.club/courses/production-ai-agents-generative-media/2026/project/project-attempt-2) and [Research Project (Attempt 2)](https://datatalks.club/courses/production-ai-agents-generative-media/2026/project/research-attempt-2) | Capstone |
+| Fri 5 Feb 2027 | Peer review (Attempt 2) | Capstone |
 
 All session recordings are collected in the [YouTube playlist](https://www.youtube.com/playlist?list=PLC73BZc0zZKM).
 
@@ -106,8 +108,8 @@ Mon 16 Nov - Sun 6 Dec 2026 (three weeks)
 * Containers for generative AI
 * Serving vs batch inference
 * Measuring startup, load and generation costs
-* **Homework 1: GPU Media Worker** (your creative idea in, an asset plus cost per asset and self-host breakeven out), due Mon 7 Dec
-* **Capstone proposal**
+* **Homework 1: GPU Media Worker** (your creative idea in, an asset plus cost per asset and self-host breakeven out), due Fri 11 Dec
+* **Optional capstone planning** with the [proposal template](projects/proposal-template.md). The first submission is the finished capstone.
 
 ### [Module 2: Multi-Agent Media Workflows](/02-multi-agent-media-workflows)
 
@@ -117,7 +119,7 @@ Mon 7 - Sun 13 Dec 2026
 * Starting and stopping GPUs from the agent
 * Long-running Jobs as tools
 * Reviewing images before the video
-* **Homework 2: Media Agent** (a 10-second ad plus an execution trace), due Mon 14 Dec
+* **Homework 2: Media Agent** (a 10-second ad plus an execution trace), due Mon 21 Dec
 
 ### [Module 3: Batch Media Generation at Scale](/03-batch-media-generation-at-scale)
 
@@ -127,7 +129,7 @@ Mon 14 - Sun 20 Dec 2026 · Run → Recover → Optimize → Control
 * 3.2 Spot GPUs and Surviving Interruptions
 * 3.3 Reducing Media Generation Costs
 * 3.4 Keeping Batch Runs Within Limits
-* **Homework 3: Factory Scale Challenge** (200 records over 10 parallel Jobs, leaderboard), due Mon 21 Dec
+* **Homework 3: Factory Scale Challenge** (200 illustration orders using your available Spot quota), due Mon 21 Dec
 
 ### [Module 4: Evaluation, Observability and Production](/04-evaluation-observability-production)
 
@@ -143,13 +145,13 @@ Mon 21 - Sun 27 Dec 2026 · Measure → Improve → Understand → Decide
 
 ### [Capstone Project](/projects)
 
-A multimodal agent using at least two GPU media models, shared publicly and running on Nebius Serverless AI. You write the proposal in Module 1 and submit the project by **Fri 15 Jan 2027**, then review your peers' projects.
+Choose the Standard track to build a media generation system or the Research track to run an experiment. Both tracks generate media on Nebius Serverless AI and publish the source code. The [project ideas](projects/ideas.md) can help you choose what to build. Check the [project evaluation criteria](projects/README.md#project-evaluation-criteria) for your track. The first deadline is Thu 7 Jan 2027 for both tracks. Choose a submission attempt and complete three peer reviews by its review deadline.
 
 <p align="center">
   <img src="images/capstone-requirements.png" alt="Capstone requirements: an agent with 2+ tools, an async GPU workload, assets in object storage, an eval suite, tracing, an SLO, a cost report, and proof that a killed run resumes without redoing finished work" width="100%">
 </p>
 
-Your project needs:
+For the Standard track, use at least two GPU media models and include the following.
 
 * An agent with 2+ tools
 * An async GPU workload
@@ -160,7 +162,7 @@ Your project needs:
 * A cost report
 * Proof that a killed run resumes without redoing finished work
 
-Ideas: a marketing studio, podcast producer, video localization, storybook generator, product ad agent or paper-to-explainer video.
+Explore [capstone ideas and AI prompts](projects/ideas.md) to choose a problem.
 
 Already have an idea? Tell us what you're building, and [apply](https://datatalks.club/courses/production-ai-agents-generative-media#register).
 
